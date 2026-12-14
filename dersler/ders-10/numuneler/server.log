@@ -1,0 +1,10 @@
+2026-12-13 09:01:12 | INFO | User 'elvin_99' logged in from IP 192.168.1.14
+2026-12-13 09:05:43 | INFO | Product ID 402 viewed by 'elvin_99'
+2026-12-13 09:12:08 | WARNING | Slow response time (3.4s) on /api/products
+2026-12-13 09:15:22 | ERROR | Payment failed for User 'nigar_m' - Card declined
+2026-12-13 09:18:55 | INFO | User 'kamran_dev' logged in from IP 10.0.0.5
+2026-12-13 09:22:10 | ERROR | Database connection timeout on /api/orders
+2026-12-13 09:25:01 | INFO | Order #1045 created successfully
+2026-12-13 09:30:44 | WARNING | Disk usage reached 85% on server-eu-1
+2026-12-13 09:34:19 | ERROR | FileNotFoundError: invoice_1045.pdf missing
+2026-12-13 09:40:00 | INFO | User 'elvin_99' logged out
