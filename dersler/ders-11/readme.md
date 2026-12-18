@@ -1,16 +1,17 @@
+
 # Material - built-in funksiyalar, comprehension və lambda, map, filter
 
-> ### [TAPŞIRIQLAR ➔](https://claude.ai/chat/tapsiriqlar.md)
+> ### [TAPŞIRIQLAR ➔](./tapsiriqlar.md)
 
 ## Mövzular
 
-* [1. Xatırlatma: list və dövr](https://claude.ai/chat/b4d76165-bbe4-4643-9152-e024c7d3e40a#1-xat%C4%B1rlatma-list-v%C9%99-d%C3%B6vr)
-* [2. Dövr ilə əl ilə süzmək (filter)](https://claude.ai/chat/b4d76165-bbe4-4643-9152-e024c7d3e40a#2-d%C3%B6vr-il%C9%99-%C9%99l-il%C9%99-s%C3%BCzm%C9%99k-filter)
-* [3. Dövr ilə məlumatı dəyişmək](https://claude.ai/chat/b4d76165-bbe4-4643-9152-e024c7d3e40a#3-d%C3%B6vr-il%C9%99-m%C9%99lumat%C4%B1-d%C9%99yi%C5%9Fm%C9%99k)
-* [4. Hazır funksiyalar: zip, any, all, round, sorted](https://claude.ai/chat/b4d76165-bbe4-4643-9152-e024c7d3e40a#4-haz%C4%B1r-funksiyalar-zip-any-all-round-sorted)
-* [5. Comprehension: qısa yol](https://claude.ai/chat/b4d76165-bbe4-4643-9152-e024c7d3e40a#5-comprehension-q%C4%B1sa-yol)
-* [6. lambda, map və filter](https://claude.ai/chat/b4d76165-bbe4-4643-9152-e024c7d3e40a#6-lambda-map-v%C9%99-filter)
-* [Ümumi](https://claude.ai/chat/b4d76165-bbe4-4643-9152-e024c7d3e40a#%C3%BCmumi)
+* [1. dövrlər](#1-dövrlər)
+* [2. Dövr ilə filter](#2-dövr-ilə-filter)
+* [3. Dövr ilə məlumatı dəyişmək](#3-dövr-ilə-məlumatı-dəyişmək)
+* [4. Hazır funksiyalar: zip, any, all, round, sorted](#4-hazır-funksiyalar-zip-any-all-round-sorted)
+* [5. Comprehension: qısa yol](#5-comprehension-qısa-yol)
+* [6. lambda, map və filter](#6-lambda-map-və-filter)
+* [Ümumi](#ümumi)
 
 ## 1. dövrlər
 
@@ -331,7 +332,6 @@ unikal = {seher for seher in seherler}
 print(unikal)    # {'Bakı', 'Gəncə', 'Şəki'}  (sıra dəyişə bilər)
 ```
 
-
 | Növ           | Yazılış              | Nəticə |
 | :------------- | :---------------------- | :------- |
 | **list** | `[ifadə for x in a]` | list     |
@@ -422,7 +422,7 @@ print(kecenler)    # [85, 90, 55]
 
 ### üç yol
 
-**keçən ballara 5 bonus əlavə etmək** 
+**keçən ballara 5 bonus əlavə etmək**
 
 ```python
 # 1) Normal dövr: ən aydın
