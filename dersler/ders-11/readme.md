@@ -1,4 +1,3 @@
-
 # Material - built-in funksiyalar, comprehension və lambda, map, filter
 
 > ### [TAPŞIRIQLAR ➔](./tapsiriqlar.md)
