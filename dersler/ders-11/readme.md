@@ -4,8 +4,7 @@
 
 ## Mövzular
 
-* [1. dövrlər](#1-dövrlər)
-* [2. Dövr ilə filter](#2-dövr-ilə-filter)
+* [1. dövrlər](#1-dövrlər)[2. Dövr ilə filter](#2-dövr-ilə-filter)
 * [3. Dövr ilə məlumatı dəyişmək](#3-dövr-ilə-məlumatı-dəyişmək)
 * [4. Hazır funksiyalar: zip, any, all, round, sorted](#4-hazır-funksiyalar-zip-any-all-round-sorted)
 * [5. Comprehension: qısa yol](#5-comprehension-qısa-yol)
