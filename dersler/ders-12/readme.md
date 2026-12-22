@@ -1,5 +1,7 @@
 # Material - Modullar, venv, pip və standart kitabxana
 
+> ### [TAPŞIRIQLAR ➔](./tapsiriqlar.md)
+
 ## Mövzular
 
 * [1. Modul və import](#1-modul-və-import)
